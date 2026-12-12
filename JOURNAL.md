@@ -1,0 +1,38 @@
+# Journal
+
+Une entrée par session de travail, la plus récente en haut. Ce fichier existe pour qu'une nouvelle conversation sache où on en est sans avoir à tout réexpliquer.
+
+Format: date, qui (humain seul, ou avec quel agent), ce qui a été fait, ce qui bloque, prochaine étape.
+
+---
+
+## 2026-12-08 — Gauthier + Claude
+
+**Fait**
+- Bascule de React vers Python et PySide6 (ADR-008), avant d'avoir écrit la moindre ligne de code
+- Choix de PySide6 plutôt que PyQt6 pour la licence LGPL (ADR-009)
+- Ajout de `docs/PIEGES.md`, de la clause de précédence et de la protection d'`AGENTS.md`, inspirées d'un guide de session en production
+- T-001, T-003, T-004 et T-005 réécrits pour Python; T-015 (cache d'images) et T-016 (overlay) ajoutés
+
+**Bloqué**
+- Toujours T-002: la source de données n'est pas confirmée. Le travail de T-002 et T-004 est identique quel que soit le langage, donc le changement de pile n'a rien coûté.
+
+**Prochaine étape**
+- T-001 sur le poste fixe: venv, structure de paquet, fenêtre vide, premier commit
+- T-002: DevTools sur le portail officiel
+
+---
+
+## 2026-12-04 — Gauthier + Claude
+
+**Fait**
+- Mise en place du système d'organisation du dépôt: `AGENTS.md`, `docs/ARCHITECTURE.md`, `docs/DECISIONS.md`, `tickets/`, ce journal
+- Six décisions d'architecture consignées (ADR-001 à ADR-006)
+- Backlog du milestone 1 écrit, tickets T-001 à T-005 détaillés
+
+**Bloqué**
+- La source de données n'est pas encore confirmée. L'API interne du portail officiel doit être trouvée via les DevTools (T-002). Tant que ce n'est pas fait, la couche de normalisation ne peut pas être écrite contre une vraie structure.
+
+**Prochaine étape**
+- T-001: initialiser le projet Vite + React et faire le premier commit
+- T-002: trouver l'endpoint de l'API et coller un échantillon de la réponse dans le ticket
