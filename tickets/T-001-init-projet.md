@@ -1,11 +1,11 @@
 ---
 id: T-001
 title: Initialiser le projet Python et le dépôt Git
-status: todo
+status: done
 milestone: 1
 depends_on: []
 created: 2026-12-04
-closed:
+closed: 2026-12-17
 ---
 
 ## Contexte
@@ -14,16 +14,26 @@ Point de départ. Environnement virtuel, structure de paquet, dépôt Git, et un
 
 ## Critères d'acceptation
 
-- [ ] `python --version` renvoie 3.12 ou plus
-- [ ] Dossier `sv-tracker` créé, environnement virtuel `.venv` dedans, activé
-- [ ] `pip install PySide6 requests` passe, et `pip freeze > requirements.txt` est fait
-- [ ] La structure de paquet existe (voir Notes)
-- [ ] `python -m sv_tracker` ouvre une fenêtre vide avec un titre
-- [ ] `.gitignore` contient au minimum `.venv/`, `__pycache__/`, `assets/`, `*.pyc`
-- [ ] Les fichiers d'organisation sont en place à la racine
-- [ ] `git status` ne montre ni `.venv` ni `__pycache__`
-- [ ] Premier commit fait, dépôt distant créé sur GitHub, `git push` effectué
-- [ ] Projet ouvert dans PyCharm ou WebStorm via Open sur le dossier, avec `.venv` reconnu comme interpréteur
+- [x] `python --version` renvoie 3.12 ou plus
+- [x] Dossier `sv-tracker` créé, environnement virtuel `.venv` dedans, activé
+- [x] `pip install PySide6 requests` passe, et `pip freeze > requirements.txt` est fait
+- [x] La structure de paquet existe (voir Notes)
+- [x] `python -m sv_tracker` ouvre une fenêtre vide avec un titre
+- [x] `.gitignore` contient au minimum `.venv/`, `__pycache__/`, `assets/`, `*.pyc`
+- [x] Les fichiers d'organisation sont en place à la racine
+- [x] `git status` ne montre ni `.venv` ni `__pycache__`
+- [x] Premier commit fait, dépôt distant créé sur GitHub, `git push` effectué
+- [x] Projet ouvert dans PyCharm ou WebStorm via Open sur le dossier, avec `.venv` reconnu comme interpréteur
+
+## Vérification (2026-12-17)
+
+- `.venv`: Python 3.13.7
+- `requirements.txt`: PySide6 6.12.1, requests 2.34.2
+- Fenêtre ouverte par script: visible, titre `My Shadowverse Deck Tracker`, 1200 x 800
+- `python -m sv_tracker` lancé 5 secondes: aucune erreur, tué par le timeout
+- `.gitignore` couvre `.venv/`, `__pycache__/`, `*.py[cod]`, `assets/`; `git ls-files` ne liste ni `.venv` ni `__pycache__`
+- `main` suivait `origin/main` sur `github.com/Blobwy/sv-tracker`
+- `.idea/misc.xml` pointe sur `.venv` comme interpréteur Python
 
 ## Notes
 

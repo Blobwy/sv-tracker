@@ -6,6 +6,21 @@ Format: date, qui (humain seul, ou avec quel agent), ce qui a été fait, ce qui
 
 ---
 
+## 2026-12-17 — Gauthier + Claude
+
+**Fait**
+- T-001 fermé: projet Python en place, fenêtre PySide6 vérifiée (titre, taille, lancement par `python -m sv_tracker`), dépôt poussé sur GitHub, `.venv` reconnu par PyCharm. Le travail avait été fait entre deux sessions sans entrée de journal ni changement de statut
+- `docs/ARCHITECTURE.md`: deux restes de l'époque React corrigés (`src/data/` devient `sv_tracker/data/`, `normalize.js` devient `normalize.py`)
+- Attribution Claude désactivée dans les commits et les PR (réglage global de Claude Code, hors dépôt)
+
+**Bloqué**
+- T-002: la source de données n'est toujours pas confirmée
+
+**Prochaine étape**
+- T-002: DevTools sur `shadowverse-wb.com/en/deck/cardslist/`, noter l'URL et coller un échantillon de carte dans le ticket
+
+---
+
 ## 2026-12-08 — Gauthier + Claude
 
 **Fait**
