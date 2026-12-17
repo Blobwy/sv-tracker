@@ -12,7 +12,7 @@ Chaque milestone est utile seul. Le milestone 3 ne doit pas être commencé avan
 
 ## La couche de données
 
-Règle centrale du projet: la source de données va changer. Elle a déjà changé une fois. Tout ce qui sait d'où vient la donnée est isolé dans `src/data/`.
+Règle centrale du projet: la source de données va changer. Elle a déjà changé une fois. Tout ce qui sait d'où vient la donnée est isolé dans `sv_tracker/data/`.
 
 ```
 sv_tracker/
@@ -77,7 +77,7 @@ Contraintes DotGG: maximum une requête par seconde, mettre en cache de notre c�
 
 Ces pièges ont coûté du temps. Les relire avant de toucher à la couche de données.
 
-1. **Tout est en chaîne de caractères.** Un coût de 7 arrive comme `"7"`, pas `7`. Convertir dans `normalize.js`, jamais ailleurs.
+1. **Tout est en chaîne de caractères.** Un coût de 7 arrive comme `"7"`, pas `7`. Convertir dans `normalize.py`, jamais ailleurs.
 2. **Les booléens sont `"0"` / `"1"`.** Et une chaîne non vide est vraie en Python: `bool("0")` vaut `True`, donc `if raw["is_token"]:` est toujours vrai. Il faut comparer explicitement, puis convertir en vrai booléen.
 3. **Les noms internes de classes ne sont pas les noms affichés.** Le portail officiel utilise les identifiants hérités du premier Shadowverse:
 
