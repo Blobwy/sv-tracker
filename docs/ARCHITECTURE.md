@@ -67,19 +67,33 @@ Card
 
 | Source | État | Rôle |
 |---|---|---|
-| Portail officiel `shadowverse-wb.com` | API interne non documentée, à découvrir via DevTools | plan A |
-| API DotGG `api.dotgg.gg/cgfw/getcards?game=shadowverse` | publique, documentée sur dotgg.gg/api, fournie sans garantie | plan B |
+| Portail officiel `shadowverse-wb.com` | API interne non documentée, trouvée et testée le 2026-12-17 (T-002) | **retenue** |
+| API DotGG `api.dotgg.gg/cgfw/getcards?game=shadowverse` | publique, documentée sur dotgg.gg/api, fournie sans garantie | secours, non utilisé |
 | `ParticleG/shadowverse-wb-db` | mort (dernier commit juillet 2025, Set 1 seulement) | rejeté |
 
-Contraintes DotGG: maximum une requête par seconde, mettre en cache de notre côté, et le format peut changer sans avis.
+Source retenue:
+
+```
+GET https://shadowverse-wb.com/web/CardList/cardList?offset=0
+Lang: en
+```
+
+- Pagination par `offset`, 30 cartes par page, 887 cartes au total (`data.count`) en décembre 2026
+- La langue vient de l'en-tête HTTP `Lang`. Sans lui, la réponse est en japonais
+- Les cartes sont dans `data.card_details`, un objet indexé par `card_id`, avec un bloc `common` par carte
+- Les noms des sets et des traits arrivent dans la réponse (`data.card_set_names`, `data.tribe_names`)
+
+Le détail, un échantillon complet et la correspondance avec le modèle `Card` sont dans `tickets/T-002-trouver-source-donnees.md`.
+
+Rester poli avec le serveur: une seconde entre deux requêtes, et on télécharge une fois pour garder en local. Mêmes règles pour DotGG si on y revient.
 
 ## Pièges connus
 
 Ces pièges ont coûté du temps. Les relire avant de toucher à la couche de données.
 
-1. **Tout est en chaîne de caractères.** Un coût de 7 arrive comme `"7"`, pas `7`. Convertir dans `normalize.py`, jamais ailleurs.
-2. **Les booléens sont `"0"` / `"1"`.** Et une chaîne non vide est vraie en Python: `bool("0")` vaut `True`, donc `if raw["is_token"]:` est toujours vrai. Il faut comparer explicitement, puis convertir en vrai booléen.
-3. **Les noms internes de classes ne sont pas les noms affichés.** Le portail officiel utilise les identifiants hérités du premier Shadowverse:
+1. **Tout est en chaîne de caractères (ancienne source seulement).** Un coût de 7 arrivait comme `"7"`, pas `7`. L'API officielle renvoie de vrais `int`, `bool` et `null`: ce piège ne s'applique pas à elle. Il reste ici pour le jour où on changerait de source. Dans tous les cas, les conversions se font dans `normalize.py`, jamais ailleurs.
+2. **Les booléens sont `"0"` / `"1"` (ancienne source seulement).** Une chaîne non vide est vraie en Python: `bool("0")` vaut `True`, donc `if raw["is_token"]:` est toujours vrai. L'API officielle renvoie de vrais booléens. Même remarque qu'au point 1.
+3. **Les noms internes de classes ne sont pas les noms affichés.** L'API officielle renvoie `class` sous forme de numéro (0 à 7), sans table de noms: la correspondance reste à établir (T-004). La table ci-dessous, notée avant T-002, donne les identifiants hérités du premier Shadowverse et les noms affichés; elle n'a pas été revérifiée contre l'API:
 
 | Interne | Affiché |
 |---|---|
@@ -94,6 +108,10 @@ Ces pièges ont coûté du temps. Les relire avant de toucher à la couche de do
 
 4. **Les tokens ne sont pas des cartes jouables.** Ce sont les jetons générés en partie. Ils doivent être exclus de la construction de deck, mais gardés en base parce que le milestone 2 devra les reconnaître à l'écran.
 5. **Les sets sortent souvent.** Le jeu était au Set 6 en avril 2026 et au Set 8 en décembre 2026. Rien dans le code ne doit supposer une liste de sets fixe.
+6. **Une page contient plus de cartes que la page.** `data.card_details` inclut les cartes liées (tokens, transformations) en plus des 30 de la page: 41 entrées pour 30 id sur la première page. Paginer sur `data.sort_card_id_list` et dédoublonner par `card_id`.
+7. **`evo` change de type.** Liste vide `[]` sans évolution, objet avec évolution. Tester avant d'indexer.
+8. **Pas de `None` pour l'attaque et la vie.** Les cartes qui ne sont pas des followers ont `atk: 0` et `life: 0`. Le `None` du modèle se dérive du type dans `normalize.py`.
+9. **Pas d'URL d'image.** L'API donne `card_image_hash` (32 caractères hexadécimaux), et le bloc `evo` a le sien. Le gabarit d'URL reste à trouver (T-015).
 
 ## Règles non négociables
 
