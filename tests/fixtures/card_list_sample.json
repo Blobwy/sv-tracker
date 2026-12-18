@@ -1,0 +1,362 @@
+{
+  "data_headers": {
+    "result_code": 1
+  },
+  "data": {
+    "cards": {
+      "10112120": {
+        "related_card_ids": [
+          90011110
+        ],
+        "specific_effect_card_ids": []
+      },
+      "10111310": {
+        "related_card_ids": [
+          90011110
+        ],
+        "specific_effect_card_ids": []
+      }
+    },
+    "card_details": {
+      "10112120": {
+        "common": {
+          "card_id": 10112120,
+          "name": "Good Fairy of the Pond",
+          "name_ruby": "Good Fairy of the Pond",
+          "base_card_id": 10112120,
+          "card_resource_id": 101121200,
+          "atk": 1,
+          "life": 1,
+          "flavour_text": "Deep in the woods, a man is going mad with thirst. He fears to drink because he has heard tales of fay and enchanted waters. His ears are ringing. He thinks that he will die here alone, but then the ringing softens into a voice like a silver bell.",
+          "skill_text": "<b><color=Keyword>Last Words</color></b>: Add a <b><i><color=Keyword>Fairy</color></i></b> to your hand.",
+          "card_set_id": 10001,
+          "type": 1,
+          "class": 1,
+          "tribes": [
+            0
+          ],
+          "cost": 1,
+          "rarity": 2,
+          "cv": "Meg McClain",
+          "illustrator": "",
+          "questions": [],
+          "is_token": false,
+          "is_include_rotation": false,
+          "deck_enabled_num": 3,
+          "card_image_hash": "7c4d83e4801142998292e3392653f9a1",
+          "card_banner_image_hash": "0e33dd4322354581bb5e2727192ce7c0",
+          "original_card_id": null,
+          "starter_card": {
+            "card_id": 86212140,
+            "name": "Good Fairy of the Pond",
+            "name_ruby": "Good Fairy of the Pond",
+            "base_card_id": 86212140,
+            "card_resource_id": 862121400,
+            "atk": 1,
+            "life": 1,
+            "flavour_text": "Deep in the woods, a man is going mad with thirst. He fears to drink because he has heard tales of fay and enchanted waters. His ears are ringing. He thinks that he will die here alone, but then the ringing softens into a voice like a silver bell.",
+            "skill_text": "<b><color=Keyword>Last Words</color></b>: Add a <b><i><color=Keyword>Fairy</color></i></b> to your hand.",
+            "card_set_id": 81001,
+            "type": 1,
+            "class": 1,
+            "tribes": [
+              0
+            ],
+            "cost": 1,
+            "rarity": 2,
+            "cv": "Meg McClain",
+            "illustrator": "",
+            "questions": [],
+            "is_token": false,
+            "is_include_rotation": false,
+            "deck_enabled_num": 3,
+            "card_image_hash": "88066401ac1d4b56be70baf2c6349883",
+            "card_banner_image_hash": "7df93210b5b449b6bc050931bb9f9dea",
+            "evo": {
+              "card_resource_id": 862121401,
+              "flavour_text": "Get your fresh pond water!\nOne sip will fly you straight to paradise!\nWait, why are you running?\nI swear it's free of charge!",
+              "skill_text": "<b><color=Keyword>Last Words</color></b>: Add a <b><i><color=Keyword>Fairy</color></i></b> to your hand.",
+              "card_image_hash": "0a0bc4d475a243a6a9207371325a5385",
+              "card_banner_image_hash": "5d92c3ac30754fc9ade11ee7461490dc"
+            }
+          },
+          "is_starter_ability_changed": false
+        },
+        "evo": {
+          "card_resource_id": 101121201,
+          "flavour_text": "Get your fresh pond water!\nOne sip will fly you straight to paradise!\nWait, why are you running?\nI swear it's free of charge!",
+          "skill_text": "<b><color=Keyword>Last Words</color></b>: Add a <b><i><color=Keyword>Fairy</color></i></b> to your hand.",
+          "card_image_hash": "687e752b42f94232a5c862da12a83382",
+          "card_banner_image_hash": "4e7cafe580ad45fcbe07ae0a59022ecd"
+        },
+        "style_card_list": []
+      },
+      "90011110": {
+        "common": {
+          "card_id": 90011110,
+          "name": "Fairy",
+          "name_ruby": "Fairy",
+          "base_card_id": 90011110,
+          "card_resource_id": 900111100,
+          "atk": 1,
+          "life": 1,
+          "flavour_text": "There are as many fairy sightings as there are leaves in the forest. Most claim wildly different things, but there is one common vine connecting the stories: \"Beware of fairy tricks.\"",
+          "skill_text": "<b><color=Keyword>Rush</color></b>",
+          "card_set_id": 90000,
+          "type": 1,
+          "class": 1,
+          "tribes": [
+            5
+          ],
+          "cost": 1,
+          "rarity": 1,
+          "cv": "Cristina \"Vee\" Valenzuela",
+          "illustrator": "Ov",
+          "questions": [],
+          "is_token": true,
+          "is_include_rotation": false,
+          "deck_enabled_num": 3,
+          "card_image_hash": "5a5bfa5571944dd29200eb1ffa1c0416",
+          "card_banner_image_hash": "f7088ae16874478caab14bc0cd4736e4",
+          "original_card_id": null,
+          "starter_card": {
+            "card_id": 86211190,
+            "name": "Fairy",
+            "name_ruby": "Fairy",
+            "base_card_id": 86211190,
+            "card_resource_id": 862111900,
+            "atk": 1,
+            "life": 1,
+            "flavour_text": "There are as many fairy sightings as there are leaves in the forest. Most claim wildly different things, but there is one common vine connecting the stories: \"Beware of fairy tricks.\"",
+            "skill_text": "<b><color=Keyword>Rush</color></b>",
+            "card_set_id": 81002,
+            "type": 1,
+            "class": 1,
+            "tribes": [
+              5
+            ],
+            "cost": 1,
+            "rarity": 1,
+            "cv": "Cristina \"Vee\" Valenzuela",
+            "illustrator": "Ov",
+            "questions": [],
+            "is_token": true,
+            "is_include_rotation": false,
+            "deck_enabled_num": 3,
+            "card_image_hash": "079dfbb8e8de4d15ab33432bffc49c3d",
+            "card_banner_image_hash": "3786802288244fdba96038e89afb1837",
+            "evo": {
+              "card_resource_id": 862111901,
+              "flavour_text": "The witnesses may have been unreliable; they may have had run-ins with different fairies; they may even have fallen victim to illusion. Only one thing is certain: They have been toyed with.\n—Analytical paper on fairies",
+              "skill_text": "<b><color=Keyword>Rush</color></b>",
+              "card_image_hash": "e65f658966fd4e6ba272f6cd656aefa7",
+              "card_banner_image_hash": "706d8ded2ad04e128278e1dc2118adb1"
+            }
+          },
+          "is_starter_ability_changed": false
+        },
+        "evo": {
+          "card_resource_id": 900111101,
+          "flavour_text": "The witnesses may have been unreliable; they may have had run-ins with different fairies; they may even have fallen victim to illusion. Only one thing is certain: They have been toyed with.\n—Analytical paper on fairies",
+          "skill_text": "<b><color=Keyword>Rush</color></b>",
+          "card_image_hash": "e7a2a7833e7743149fba1bf93b4abf40",
+          "card_banner_image_hash": "16ed037f7939481db1ece7dbc17a1d88"
+        },
+        "style_card_list": [
+          {
+            "hash": "fa9ee787b3a548b3aac986969ae967cf",
+            "evo_hash": "437b176739c14c1b9baa2e35ac3ff8f8",
+            "name": "",
+            "name_ruby": "",
+            "cv": "",
+            "illustrator": "HIROSHI KAIEDA",
+            "skill_text": "",
+            "flavour_text": "",
+            "evo_flavour_text": ""
+          },
+          {
+            "hash": "4cf3327a1ea44c08908627163a1c0de8",
+            "evo_hash": "380d76057c4646a2b6aa53e054723eab",
+            "name": "",
+            "name_ruby": "",
+            "cv": "",
+            "illustrator": "nzaza",
+            "skill_text": "",
+            "flavour_text": "the fairy loved poking people with her sword, because then they would play tag with her.",
+            "evo_flavour_text": "one day, a masked man whipped up a whimsical breeze while playing with her. delighted by it, the fairy rode the wind right out of the forest."
+          }
+        ]
+      },
+      "10111310": {
+        "common": {
+          "card_id": 10111310,
+          "name": "Fairy Convocation",
+          "name_ruby": "Fairy Convocation",
+          "base_card_id": 10111310,
+          "card_resource_id": 101113100,
+          "atk": 0,
+          "life": 0,
+          "flavour_text": "A command from a superior? Means as much to a fairy as a midge's fart. But a cry of help from a friend? Never known the small folk to leave one unheeded.\n—Anonymous wood elf",
+          "skill_text": "Add 2 copies of <b><i><color=Keyword>Fairy</color></i></b> to your hand.",
+          "card_set_id": 10001,
+          "type": 4,
+          "class": 1,
+          "tribes": [
+            0
+          ],
+          "cost": 1,
+          "rarity": 1,
+          "cv": "",
+          "illustrator": "",
+          "questions": [],
+          "is_token": false,
+          "is_include_rotation": false,
+          "deck_enabled_num": 3,
+          "card_image_hash": "d9a9989833f04024b56cb181474da5d3",
+          "card_banner_image_hash": "867417efce6f494aa254eff5ded8e0fd",
+          "original_card_id": null,
+          "starter_card": {
+            "card_id": 86211310,
+            "name": "Fairy Convocation",
+            "name_ruby": "Fairy Convocation",
+            "base_card_id": 86211310,
+            "card_resource_id": 862113100,
+            "atk": 0,
+            "life": 0,
+            "flavour_text": "A command from a superior? Means as much to a fairy as a midge's fart. But a cry of help from a friend? Never known the small folk to leave one unheeded.\n—Anonymous wood elf",
+            "skill_text": "Add 2 copies of <b><i><color=Keyword>Fairy</color></i></b> to your hand.",
+            "card_set_id": 81001,
+            "type": 4,
+            "class": 1,
+            "tribes": [
+              0
+            ],
+            "cost": 1,
+            "rarity": 1,
+            "cv": "",
+            "illustrator": "",
+            "questions": [],
+            "is_token": false,
+            "is_include_rotation": false,
+            "deck_enabled_num": 3,
+            "card_image_hash": "ae7c5ca940f14717b699a30bd19106f8",
+            "card_banner_image_hash": "9417ec645ec14d77881eb495495b9306",
+            "evo": []
+          },
+          "is_starter_ability_changed": false
+        },
+        "evo": [],
+        "style_card_list": [
+          {
+            "hash": "13e272dc66754058b67cabb6e7c14b03",
+            "evo_hash": "",
+            "name": "",
+            "name_ruby": "",
+            "cv": "Erin Yvette",
+            "illustrator": "",
+            "skill_text": "",
+            "flavour_text": "",
+            "evo_flavour_text": ""
+          }
+        ]
+      }
+    },
+    "specific_effect_card_info": {},
+    "tribe_names": {
+      "0": "-",
+      "2": "Officer",
+      "3": "Luminous",
+      "4": "Levin",
+      "5": "Pixie",
+      "6": "Departed",
+      "8": "Earth Sigil",
+      "11": "Mysteria",
+      "12": "Golem",
+      "13": "Shikigami",
+      "14": "Artifact",
+      "15": "Puppetry",
+      "17": "Marine",
+      "18": "Loot",
+      "19": "Encroacher",
+      "20": "Anathema",
+      "21": "Clue"
+    },
+    "card_set_names": {
+      "10000": "Basic",
+      "10001": "Legends Rise",
+      "10002": "Infinity Evolved",
+      "10003": "Heirs of the Omen",
+      "10004": "Skybound Dragons",
+      "10005": "Blossoming Fate",
+      "10006": "Apocalypse Pact",
+      "10007": "Anathema's Gambit",
+      "10008": "Chronicle of Destiny",
+      "10009": "Revenants of Azvaldt",
+      "10010": "Deicide in Nacreheim"
+    },
+    "skill_names": {
+      "0": "",
+      "1": "Fanfare",
+      "2": "Last Words",
+      "3": "Evolve",
+      "4": "Strike",
+      "5": "Ward",
+      "6": "Storm",
+      "7": "Ambush",
+      "8": "Bane",
+      "9": "Drain",
+      "10": "Overflow",
+      "12": "On Spellboost",
+      "13": "Countdown",
+      "14": "Necromancy",
+      "15": "Earth Rite",
+      "16": "Rush",
+      "17": "Clash",
+      "18": "Enhance",
+      "19": "Reanimate",
+      "22": "Accelerate",
+      "23": "Invoke",
+      "24": "Crystallize",
+      "25": "Fuse",
+      "26": "Rally",
+      "27": "Earth Sigil",
+      "29": "Combo",
+      "30": "Intimidate",
+      "31": "Aura",
+      "32": "Barrier",
+      "33": "Super-Evolve",
+      "34": "Mode",
+      "35": "Engage",
+      "36": "Crest",
+      "38": "Apocalypse Deck",
+      "39": "Faith",
+      "40": "Mjerrabaine Deck",
+      "41": "Skybound Art",
+      "42": "Super Skybound Art",
+      "44": "Clue"
+    },
+    "skill_replace_text_names": {
+      "12": "Spellboost"
+    },
+    "count": 887,
+    "sort_card_id_list": [
+      10112120,
+      10111310
+    ],
+    "stats_list": {
+      "atk": {
+        "min": 0,
+        "max": 13
+      },
+      "life": {
+        "min": 0,
+        "max": 250
+      },
+      "cost": {
+        "min": 0,
+        "max": 18
+      }
+    },
+    "result_error_code": null
+  }
+}
