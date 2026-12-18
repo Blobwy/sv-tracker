@@ -12,6 +12,7 @@ Format: date, qui (humain seul, ou avec quel agent), ce qui a été fait, ce qui
 - T-002 fermé: l'API interne du portail officiel est retenue (`/web/CardList/cardList`, pagination par `offset`, 887 cartes). Endpoint relevé par Gauthier dans les DevTools, puis vérifié par Claude avec quatre appels curl
 - Correction en cours de route: la langue vient de l'en-tête `Lang: en`, pas du Referer comme supposé au départ
 - `docs/ARCHITECTURE.md`: source retenue documentée, pièges 1 et 2 marqués comme propres à l'ancienne source, quatre nouveaux pièges (cartes liées dans `card_details`, `evo` qui change de type, `atk`/`life` à 0, pas d'URL d'image)
+- `tests/fixtures/card_list_sample.json`: réponse brute réduite à trois cartes (follower avec evo, sort, token), avec un README qui explique la provenance et comment en refaire un
 
 **Bloqué**
 - Rien pour T-003. Pour T-004, les tables de `class`, `type` et `rarity` (numéros sans noms) restent à établir
