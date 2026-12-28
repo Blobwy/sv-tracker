@@ -6,6 +6,19 @@ Format: date, qui (humain seul, ou avec quel agent), ce qui a été fait, ce qui
 
 ---
 
+## 2026-12-28 — Gauthier + Claude
+
+**Fait**
+- Attribution Claude désactivée au niveau du dépôt (`.claude/settings.json`), pour ne plus refaire le réglage global sur chaque machine. Aucun ticket touché
+
+**Bloqué**
+- Rien de nouveau, voir l'entrée du 2026-12-18
+
+**Prochaine étape**
+- T-003: script de téléchargement des 30 pages, en confirmant d'abord que `Lang: en` suffit sans Referer
+
+---
+
 ## 2026-12-18 — Gauthier + Claude
 
 **Fait**
