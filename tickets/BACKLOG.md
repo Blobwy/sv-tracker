@@ -18,6 +18,7 @@ Détailler un ticket qu'on ne touchera pas avant trois semaines est du gaspillag
 | T-013 | Import et export de deck par code | T-008 |
 | T-014 | Script `python scripts/tickets.py` qui affiche le tableau des tickets | — |
 | T-016 | Fenêtre overlay: sans bordure, semi-transparente, toujours au-dessus du jeu | T-010 |
+| T-017 | Prendre en compte automatiquement les nouvelles extensions: détecter un nouveau set (`data.count` ou `card_set_names` différents du fichier local), puis mettre à jour cartes et images | T-003, T-015 |
 
 ## Milestone 2 — Capture automatique
 

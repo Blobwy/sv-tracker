@@ -11,6 +11,8 @@ curl -H "Referer: https://shadowverse-wb.com/en/deck/cardslist/" -H "Lang: en" \
   "https://shadowverse-wb.com/web/CardList/cardList?offset=0"
 ```
 
+**Antérieur au Set 11**: l'échantillon date d'avant la sortie de « Winterfest Wonders » (2026-12-23, `card_set_id` 10011). Son `count` de 887 est donc périmé et son `card_set_names` s'arrête à 10010.
+
 **Les trois cartes**, choisies parce qu'elles se renvoient l'une à l'autre:
 
 | card_id | Nom | Cas couvert |
@@ -21,7 +23,7 @@ curl -H "Referer: https://shadowverse-wb.com/en/deck/cardslist/" -H "Lang: en" \
 
 **Ce qui a été réduit**: `card_details`, `cards`, `specific_effect_card_info` et `sort_card_id_list` ne gardent que ces trois cartes. Tout le reste est intact, valeurs comprises:
 
-- `count` vaut toujours 887, le vrai total de l'API, pas 3
+- `count` vaut toujours 887, le vrai total de l'API au moment du téléchargement, pas 3
 - `tribe_names`, `card_set_names`, `skill_names`, `skill_replace_text_names` et `stats_list` sont complets
 - comme dans la vraie réponse, le token Fairy est dans `card_details` mais pas dans `sort_card_id_list`: il y figure parce que les deux autres cartes le citent dans `related_card_ids`
 

@@ -78,7 +78,7 @@ GET https://shadowverse-wb.com/web/CardList/cardList?offset=0
 Lang: en
 ```
 
-- Pagination par `offset`, 30 cartes par page, 887 cartes au total (`data.count`) en décembre 2026
+- Pagination par `offset`, 30 cartes par page. Le total est dans `data.count` et change à chaque set: en dériver le nombre de pages, ne jamais l'écrire en dur
 - La langue vient de l'en-tête HTTP `Lang`. Sans lui, la réponse est en japonais
 - Les cartes sont dans `data.card_details`, un objet indexé par `card_id`, avec un bloc `common` par carte
 - Les noms des sets et des traits arrivent dans la réponse (`data.card_set_names`, `data.tribe_names`)
@@ -107,7 +107,7 @@ Ces pièges ont coûté du temps. Les relire avant de toucher à la couche de do
 | `neutral` | Neutral |
 
 4. **Les tokens ne sont pas des cartes jouables.** Ce sont les jetons générés en partie. Ils doivent être exclus de la construction de deck, mais gardés en base parce que le milestone 2 devra les reconnaître à l'écran.
-5. **Les sets sortent souvent.** Le jeu était au Set 6 en avril 2026 et au Set 8 en décembre 2026. Rien dans le code ne doit supposer une liste de sets fixe.
+5. **Les sets sortent souvent.** Le jeu était au Set 6 en avril 2026 et au Set 11 le 23 décembre 2026. Rien dans le code ne doit supposer une liste de sets fixe.
 6. **Une page contient plus de cartes que la page.** `data.card_details` inclut les cartes liées (tokens, transformations) en plus des 30 de la page: 41 entrées pour 30 id sur la première page. Paginer sur `data.sort_card_id_list` et dédoublonner par `card_id`.
 7. **`evo` change de type.** Liste vide `[]` sans évolution, objet avec évolution. Tester avant d'indexer.
 8. **Pas de `None` pour l'attaque et la vie.** Les cartes qui ne sont pas des followers ont `atk: 0` et `life: 0`. Le `None` du modèle se dérive du type dans `normalize.py`.

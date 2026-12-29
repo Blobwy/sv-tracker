@@ -10,6 +10,10 @@ Format: date, qui (humain seul, ou avec quel agent), ce qui a été fait, ce qui
 
 **Fait**
 - Attribution Claude désactivée au niveau du dépôt (`.claude/settings.json`), pour ne plus refaire le réglage global sur chaque machine. Aucun ticket touché
+- Set 11 « Winterfest Wonders » sorti le 2026-12-23 (79 cartes, `card_set_id` 10011, information de Gauthier, pas revérifiée contre l'API): les chiffres de T-002 (887 cartes, 30 pages) et le « 30 pages » de T-003 plus bas sont périmés. T-002 reste fermé tel quel; T-003 doit dériver le nombre de pages de `data.count`
+- `card_set_id` semble suivre le motif 10000 + numéro du set: 10002 pour le set 2, 10004 pour le set 4, 10011 pour le set 11. Le `card_set_names` de la fixture va dans le même sens (10000 « Basic », puis 10001 à 10010), mais il y a des valeurs hors motif (90000 pour le token Fairy, 81001 et 81002 ailleurs dans l'échantillon). Piste à garder pour les identifiants numériques, avec une limite: les noms de sets arrivent déjà dans `data.card_set_names`, et les tables laissées ouvertes par T-002 sont `class`, `type` et `rarity`, que ce motif n'éclaire pas directement
+- `docs/ARCHITECTURE.md`: total de cartes retiré (il change à chaque set, à lire dans `data.count`), piège 5 mis à jour avec le Set 11
+- T-017 ajouté au backlog: prise en compte automatique des nouvelles extensions, à détailler plus tard
 
 **Bloqué**
 - Rien de nouveau, voir l'entrée du 2026-12-18
